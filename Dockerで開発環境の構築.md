@@ -6,6 +6,10 @@
 
 ## Docker-Composeで複数のコンテナを同時に機動させる
 1. イメージをビルドする(docker-compose.ymlがあるディレクトリ内で)
+
 `docker-compose build`
+
 2. イメージからコンテナを起動させる
+
 `docker-compose up`
+
